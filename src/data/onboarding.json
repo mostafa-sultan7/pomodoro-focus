@@ -1,0 +1,5 @@
+[
+  { "icon": "timer", "title": "Focus in short, timed sprints", "body": "Work for 25 minutes, then take a 5-minute break. After four sessions, take a longer 15-minute break. Every length is adjustable." },
+  { "icon": "notifications", "title": "Accurate, even in the background", "body": "The timer runs from timestamps, so it stays correct when you switch apps or lock your phone. A local notification tells you when each session ends." },
+  { "icon": "stats-chart", "title": "See your focus add up", "body": "Every session is saved on this device. Track daily and weekly focus time, your streak and your most productive days." }
+]
